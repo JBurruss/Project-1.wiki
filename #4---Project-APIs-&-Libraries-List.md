@@ -22,15 +22,15 @@ _Source Note: Using TechCrunch We Can Recommend Articles For The User To Read To
 
 ***
 
-### List of Advanced Functionality APIs Used For _Creating Social Media                                               
-Sign-Up/Sign-In/Account Creation Options_
+### List of Advanced Functionality APIs Used For _Account Creation 
 
+_Note: We Want To Giver Users The Option To Create An Account and To Log-In To Their Account Using Their Social Media Accounts/Log-In Information_
  
 **4. Sound Cloud API:** https://developers.soundcloud.com/docs/api/guide
 
 **5. LinkedIn API:** https://developer.linkedin.com/#
 
-_Source Note: Using LinkedIN We Can Recommend Tech Industry Influencers and Companies They Should Follow._
+_Note: Using LinkedIN We Can Also Recommend Tech Industry Influencers and Companies They Should Follow._
 
 
 ***
