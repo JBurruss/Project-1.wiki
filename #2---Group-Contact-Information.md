@@ -17,6 +17,7 @@
 Note That All Team Members Will Contribute To Both FrontEnd & BackEnd Development But Are Assigned Roles So That Each Member Uses Their Time To Research Basic and Advanced Coding Concepts That Should Be Used To Create A Web Application That Both Meets and Exceeds The Goals Of The Project - Ensure That The Best Web Application/Product Is Created! 
    
 
+
 **1. Darryl Scott**
 
      *Role: Team Leader & Designated BackEnd Developer
@@ -46,4 +47,15 @@ Note That All Team Members Will Contribute To Both FrontEnd & BackEnd Developmen
      *Cell Phone Number: (912) 341-7392
 
 
-_*Note: Scott Created A Slack Channel For The Group On Tuesday, June 27th, 2017._
+
+***
+
+### **Meeting Dates & Times:** 
+Note That Our Team Leader Daryl Scott Created A Slack Channel For Our Team On Tuesday, June 27th, 2017.
+Our Team Will Have Slack Channel Meetings On Monday Nights At 6:30 P.M.. We Will Also Meet During Class On Tuesdays and Thursdays From 6:30 P.M. to 9:30 P.M.
+
+After A Team Member Completes A Task Or Goal, They Will:
+
+1. Upload Their Work To The Team's Git Hub Repo
+2. Give Every Team Member Permission To "Review" Their Work via Git Hub
+3. Use The Team's Slack Channel To Send Notifications To Every Team Member About Updates To The Team's Git Hub Repo.
