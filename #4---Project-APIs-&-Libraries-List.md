@@ -1,13 +1,19 @@
 ### **List of APIs Used For This Project**
 
 **Core Functionality API Resource:**
+
 **>>> 1. You Tube Analytics API:** https://developers.google.com/youtube/v3/code_samples/javascript 
+
 **>>> 2. You Tube Data API:** https://developers.google.com/youtube/v3/code_samples/javascript
+
 _>>> Source Note: YouTube Developer API Resources: https://www.youtube.com/yt/dev/api-resources.html_
+
 _>>> Source Note: YouTube Documentation Page: https://developers.google.com/youtube/documentation/_
 
 **Advanced Functionality API Resources:**
+
 **>>> 3. TechCrunch API:** https://newsapi.org/techcrunch-api
+
 _>>> Source Note: The TechCrunch API Website Is 5th In the Google Search Results As of 6/30/2017. 
      Just Google "TechCrunch API" To Find The API Website._
 
