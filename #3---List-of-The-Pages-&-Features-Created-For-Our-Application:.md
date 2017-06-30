@@ -5,11 +5,12 @@ Tutorials and Guides That Will Teach Them:
 
 1. Which Coding Languages, Coding Tools, And Coding Certifications Are In Demand?
 2. How To Learn Those Languages, Tools, And Get Certifications In A Short Period Of Time?
-3. What Should Their Web Developer Resume Look Like As They Learn New Skills - Providing Resume Templates?
-4. Providing Access To Resume Building Tools Like: Basic Portfolio Projects They Should Create For Practice, 
-   Coding Games/Battles Online To Show How Their Skills Compare To Other Coders, 
-   Top Tech News Outlets They Should Be Following - i.e. a recommendation from our Career Services Team, etc.?
-
+3. What Should Their Web Developer Resume Look Like As They Learn New Skills? We Will Provide Resume Templates
+4. Providing Access To Resume Building Tools Like: 
+   >> Basic Portfolio Projects They Should Create For Practice, 
+   >> Coding Games/Battles Online To Show How Their Skills Compare To Other Coders & How Passionate They Are About Coding,
+   >> Top Tech News Outlets They Should Be Following - i.e. a recommendation from our Career Services Team, etc.?,
+   >> Top Tech News Outlets They Should Be Following - i.e. a recommendation from our Career Services Team, etc.?
 ***
 
 ### **List of The Pages & Features Created For Our Web Application:**
