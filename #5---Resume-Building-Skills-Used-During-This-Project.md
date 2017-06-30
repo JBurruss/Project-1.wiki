@@ -15,6 +15,9 @@
 
 **Technical Skills & Teamwork=Leadership Roles**
 
+* In-Demand Skills Backed By A Unique Teamwork Philosophy ! :
+> People Lead Any Time They Set An Example For How To Learn From The Instructions and Creative Visions They Are Given and When They Meet and Exceed The Expectations Of The Visionary - Playing The Role of A Person Who Can Both Be Inspired AND Can Inspire Others. This Means That Every Person Can Lead By Having Respect For The Ideas of Others And By Working With Others To Create Visions That Are Greater Than One Person Can Imagine. - Sharyn Finney (Team Cheerleader!)
+
 * Full-Stack Developer
 
 * Graphic User Interface & User Experience (Prototype) Designer (Using Adobe Creative Suite)
@@ -28,9 +31,6 @@
 * Project Management Skills for Coding/Technical Projects
 
 * Designing Efficient Workflow Processes for Coding Projects
-
-* Team's Philosophy About Leadership and Teamwork
-> People Lead Any Time They Set An Example For How To Learn From The Instructions and Creative Visions They Are Given and When They Meet and Exceed The Expectations Of The Visionary - Playing The Role of A Person Who Can Both Be Inspired AND Can Inspire Others. This Means That Every Person Can Lead By Having Respect For The Ideas of Others And By Working With Others To Create Visions That Are Greater Than One Person Can Imagine. - Sharyn Finney (Team Cheerleader!)
 
 * Proficient Accelerated Learner & Innovator !
 > Skilled At Learning New Concepts & Creating Ideas for New Business Ventures
