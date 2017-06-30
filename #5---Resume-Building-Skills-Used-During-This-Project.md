@@ -33,7 +33,9 @@
 
 * Proficient Accelerated Learner & Innovator
 > Skilled At Learning New Concepts & Creating Ideas for New Business Ventures
+
 > On Average, It Takes One Week To Learn A New Skill & One Day To Create A New Business Venture, Business Model, and Marketing Strategy That Empowers Consumers, Businesses, Governments, Academic Institutions, and Global Cultures. 
+
 > Always Ready To Be Tested As An Innovator (IQ) AND I Am Always Motivated To Innovate Because Innovative Ideas Solve Global Problems.
  
 
