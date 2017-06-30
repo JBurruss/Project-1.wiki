@@ -1,0 +1,30 @@
+### Resume Building Skills Used During This Project
+
+**Types of Web Based Applications Created**
+
+* Creating Content Management Systems for Web Applications
+
+* Creating Customer Relationship Management Systems for Web Applications
+
+* Creating Application Programming Interfaces APIs
+
+* Technical Writing (e.g. API Documentation, Web Development Best Practices)
+
+
+**Teamwork & Leadership Roles**
+
+* Graphic User Interface & User Experience Designer
+
+* Front-End Developer
+
+* Back-End Developer
+
+* Project Management Skills for Coding/Technical Projects
+
+* Designing Efficient Workflow Processes
+
+* Team's Philosophy About Leadership and Teamwork
+> People Lead Any Time They Set An Example For How To Learn From The Instructions and Creative Visions They Are Given and When They Meet and Exceed The Expectations Of The Visionary - Playing The Role of A Person Who Can Both Be Inspired AND Can Inspire Others. This Means That Every Person Can Lead By Having Respect For The Ideas of Others And By Working With Others To Create Visions That Are Greater Than One Person Can Imagine. - Sharyn Finney
+
+
+Entrepreneurship & Venture
