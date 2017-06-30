@@ -22,7 +22,7 @@ _Source Note: Using TechCrunch We Can Recommend Articles For The User To Read To
 
 ***
 
-### List of Advanced Functionality APIs Used For _Account Creation 
+### List of Advanced Functionality APIs Used For _Account Creation_ 
 
 _Note: We Want To Giver Users The Option To Create An Account and To Log-In To Their Account Using Their Social Media Accounts/Log-In Information_
  
