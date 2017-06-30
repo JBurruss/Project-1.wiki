@@ -2,7 +2,7 @@
 
 **1. Homepage** (High Priority)
 
-**2. Contact Us Feature On Homepage ** (Low Priority)
+**2. Contact Us Feature On Homepage** (Low Priority)
 
 **3. User Account Page**  (Low Priority)
    > Show Statistics For Our Main Website Like How Many Web Visitors ...
