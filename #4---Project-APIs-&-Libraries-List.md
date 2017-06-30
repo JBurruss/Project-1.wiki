@@ -22,7 +22,8 @@ _Source Note: Using TechCrunch We Can Recommend Articles For The User To Read To
 
 ***
 
-### List of Advanced Functionality APIs Used For _Creating Social Media Sign-Up/Sign-In/Account Creation Options_
+### List of Advanced Functionality APIs Used For _Creating Social Media                                               
+Sign-Up/Sign-In/Account Creation Options_
 
  
 **4. Sound Cloud API:** https://developers.soundcloud.com/docs/api/guide
