@@ -38,6 +38,6 @@ _Note: Using LinkedIN We Can Also Recommend Tech Industry Influencers and Compan
 ### List of Libraries Used For This Project
 
 
-** 5. Google Material Design Lite CSS Library:** https://getmdl.io/
+**6. Google Material Design Lite CSS Library:** https://getmdl.io/
 
-_ Source Note: At the very bottom of the page click the link that says "Download Kit"._
+_Source Note: At the very bottom of the page click the link that says "Download Kit"._
