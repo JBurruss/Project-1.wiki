@@ -1,4 +1,4 @@
-### **Georgia Institute of Technology Spring 2017 Coding Boot Camp _Group Project_**
+### **Georgia Institute of Technology Coding Boot Camp _Group Project_**
 
 **Boot Camp Instructor/Mentor:** Cj Jordan (Savannah, GA Campus)
 
