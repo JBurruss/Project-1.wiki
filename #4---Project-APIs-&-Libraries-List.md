@@ -1,4 +1,4 @@
-### **List of Core Functionality APIs Used For This Project**
+### List of Core Functionality APIs Used For This Project
 
 **1. You Tube Analytics API:** https://developers.google.com/youtube/v3/code_samples/javascript 
 
@@ -12,27 +12,30 @@ SIDE NOTE: Types of Videos: Coding Language, Coding Tools, Coding Certifications
 
 ***
 
-### **List of Advanced Functionality APIs Used For This Project: STAYING ON TOP OF TECH NEWS**
+### List of Advanced Functionality APIs Used For This Project: 
+
+### STAYING ON TOP OF TECH NEWS
 
 **3. TechCrunch API:** https://newsapi.org/techcrunch-api
 
-_Source Note: Using TechCrunch We Can Recommend Articles For The User To Read To Stay On Top Of Tech News They May Be Asked About In An Interview
+_Source Note: Using TechCrunch We Can Recommend Articles For The User To Read To Stay On Top Of Tech News They May Be Asked About In An Interview_
 
+***
 
-**3. LinkedIn API:**
+### List of Advanced Functionality APIs Used For This Project: 
+
+### CREATING SOCIAL MEDIA SIGN-UP/SIGN-IN/ACCOUNT CREATION OPTIONS
+ 
+**4. Sound Cloud API:** https://developers.soundcloud.com/docs/api/guide
+
+**5. LinkedIn API:**
 
 _Source Note: Using LinkedIN We Can Recommend Tech Industry Influencers and Companies They Should Follow._
 
 
 ***
 
-### **List of Advanced Functionality APIs Used For This Project: CREATING SOCIAL MEDIA SIGN-UP/SIGN-IN/ACCOUNT CREATION OPTIONS **
- 
-**4. Sound Cloud API:** https://developers.soundcloud.com/docs/api/guide
-
-***
-
-### **List of Libraries Used For This Project**
+### List of Libraries Used For This Project
 
 ** 5. Google Material Design Lite CSS Library:** https://getmdl.io/
 
