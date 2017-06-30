@@ -14,35 +14,36 @@
 ***
 
 ### **List of Team Members:** _Including Roles, Emails, Phone Numbers_
-
+Note That All Team Members Will Contribute To Both FrontEnd & BackEnd Development But Are Assigned Roles So That Each Member Uses Their Time To Research Basic and Advanced Coding Concepts That Should Be Used To Create A Web Application That Both Meets and Exceeds The Goals Of The Project - Ensure That The Best Web Application/Product Is Created! 
    
+
 **1. Darryl Scott**
 
-     **Role:** Team Leader, BackEnd & FrontEnd Developer
+     *Role: Team Leader & Designated BackEnd Developer
 
-     **Email:** _! Will Add Soon !_
+     *Email: Will Add Soon !
 
-     **Cell Phone Number:** _! Will Add Soon !_
+     *Cell Phone Number: Will Add Soon !
 
 
 
 **2. James "Jake" Burruss**
 
-     **Role:** BackEnd & FrontEnd Developer
+     *Role: Designated FrontEnd Developer
 
-     **Email:** _! Will Add Soon !_
+     *Email: Will Add Soon !
 
-     **Cell Phone Number:** _! Will Add Soon !_
+     *Cell Phone Number: Will Add Soon !
 
 
 
 **3. Sharyn Finney**
 
-     **Role:** BackEnd & FrontEnd Developer
+     *Role: Designated BackEnd Developer
 
-     **Email:** SharynFinney@gmail.com
+     *Email: SharynFinney@gmail.com
 
-     **Cell Phone Number:** (912) 341-7392
+     *Cell Phone Number: (912) 341-7392
 
 
 _*Note: Scott Created A Slack Channel For The Group On Tuesday, June 27th, 2017._
