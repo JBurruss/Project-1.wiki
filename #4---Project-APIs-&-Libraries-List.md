@@ -36,6 +36,6 @@ _Note: Using LinkedIN We Can Also Recommend Tech Industry Influencers and Compan
 ### List of Libraries Used For This Project
 
 
-**6. Google _M_aterial _D_esign _L_ite CSS Library / a.k.a. Google MDL:** https://getmdl.io/
+**6. Google Material Design Lite CSS Library / a.k.a. Google MDL:** https://getmdl.io/
 
 _Source Note: At the very bottom of the Google MDL CSS Library webpage, click the link that says "Download Kit"._
