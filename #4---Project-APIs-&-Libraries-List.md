@@ -13,8 +13,7 @@ SIDE NOTE: Types of Videos: Coding Language, Coding Tools, Coding Certifications
 ***
 
 ### List of Advanced Functionality APIs Used For This Project: 
-
-### STAYING ON TOP OF TECH NEWS
+### >>> Staying On Top Of Tech News
 
 **3. TechCrunch API:** https://newsapi.org/techcrunch-api
 
@@ -23,12 +22,11 @@ _Source Note: Using TechCrunch We Can Recommend Articles For The User To Read To
 ***
 
 ### List of Advanced Functionality APIs Used For This Project: 
-
-### CREATING SOCIAL MEDIA SIGN-UP/SIGN-IN/ACCOUNT CREATION OPTIONS
+### >>> Creating Social Media Sign-Up/Sign-In/Account Creation Options
  
 **4. Sound Cloud API:** https://developers.soundcloud.com/docs/api/guide
 
-**5. LinkedIn API:**
+**5. LinkedIn API:** https://developer.linkedin.com/#
 
 _Source Note: Using LinkedIN We Can Recommend Tech Industry Influencers and Companies They Should Follow._
 
