@@ -1,4 +1,4 @@
-**List of The Pages Created For Our Application:**
+List of The Pages Created For Our Application:
 
 **1. Homepage** (High Priority)
 
