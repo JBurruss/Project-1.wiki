@@ -1,4 +1,4 @@
-**List of APIs and Libraries Used For This Project**
+List of APIs and Libraries Used For This Project
 
 YouTube Developer API Resources: https://www.youtube.com/yt/dev/api-resources.html
 YouTube Documentation Page: https://developers.google.com/youtube/documentation/
