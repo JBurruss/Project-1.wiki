@@ -9,8 +9,6 @@ _Source Note: YouTube Developer API Resources: https://www.youtube.com/yt/dev/ap
 
 _Source Note: YouTube Documentation Page: https://developers.google.com/youtube/documentation/_
 
-SIDE NOTE: Types of Videos: Coding Language, Coding Tools, Coding Certifications/Study Guides/Exams, Coder/Web Development Resume Templates, Coder Interview Questions, Coder Interview Questions,
-
 ***
 
 ### List of Advanced Functionality APIs Used For _Staying On Top Of Tech News_
