@@ -14,7 +14,7 @@
 
 **[Presentation Topic #1] 
 Explain How Our Team Leader & Team Members Created A New Tech Product/Venture Idea]**
->>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
 
 **Our Innovation Strategy - How We Created A New Tech Product & A New Business Venture:**
 
@@ -32,7 +32,11 @@ Explain How Our Team Leader & Team Members Created A New Tech Product/Venture Id
 
    5. IBM
 
-   [INSERT BRIEF NOTE ABOUT: Gartner Research 
+   [INSERT BRIEF NOTE ABOUT GARTNER RESEARCH: http://www.gartner.com/technology/research/applications.jsp] 
+   Gartner Research Provides Insight Into The Different Types of Tech Markets Beyond What We In The Public And As New 
+   Developers Are Aware Of.
+   
+ 
 
 
 **Step#2. Choosing To Create OR Improve An Existing Tech Product/Service**
@@ -40,18 +44,12 @@ Explain How Our Team Leader & Team Members Created A New Tech Product/Venture Id
 *. Providing ALL of The Tools A User Needs & Wants In One Place
 *. Providing A Consistent High Quality User Experience On All Web Enabled Tech Devices
 *. Keeping In Mind New User Interface and Functionality Standards:
-   
-   Integration of Major & Minor Tech Applications
   
-   Push Notifications
-  
-   Parallax
-
-1. Navigation
-1. Cross-Platform 
- 
-1. Graphic User Interface 
-
+   1. Navigation
+   2. Graphic User Interface (e.g. Dashboards, Parallax) 
+   3. Integration of Major & Minor Tech Applications
+   4. Alerts (e.g. Push Notifications)
+   5. Preparation For Future Standards Like The Internet of Things (IoT)
 
 ***
 
@@ -68,4 +66,9 @@ Our Project Goal Is To Provide Information About Coding Resources Including:
 6. Examples Of Coder/Web Developer Resume Templates
 7. Coder Interview Questions
 
+***
 
+**[Presentation Topic # !!!!!]
+Our Professional Development Goals**
+
+Please See The Wiki Page Entitled "#5 Resume Building Skills Used During This Project". 
