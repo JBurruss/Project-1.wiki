@@ -10,7 +10,7 @@
 
 * Creating Application Programming Interfaces APIs
 
-* Technical Writing (e.g. API Documentation, Web Development Best Practices)
+* Technical Writing (e.g. API Documentation, Web Development Best Practices, Coding Course Curriculum)
 
 ***
 
