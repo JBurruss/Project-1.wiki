@@ -51,6 +51,10 @@
   https://github.com/hakimel/reveal.js/wiki/Example-Presentations] 
 
 
+* [SPECIAL NOTE: Will Add Web Application Statistics To Our Resumes To Demonstrate The Effectiveness Of Our Technical and 
+  Marketing Strategies] 
+
+
 ***
 
 **Business Skills**
