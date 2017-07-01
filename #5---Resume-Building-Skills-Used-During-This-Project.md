@@ -1,6 +1,5 @@
 ### Resume Building Skills Used During This Project
 
-***
 
 
 
