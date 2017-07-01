@@ -10,6 +10,7 @@
 
 **Team Name:** Bonzai Assasins
 
+**Pseudo Company Name & Domain:** The Master Coder.me
 
 ***
 
