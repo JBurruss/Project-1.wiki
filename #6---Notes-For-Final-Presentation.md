@@ -27,7 +27,7 @@ How We Created A New Tech Product & A New Business Venture:
    4. Amazon
 
 
-**Step#2. Serving An Existing Market OR Creating A New Market**
+**Step#2. Improving An Existing Market OR Creating A New Market**
    
 *. Evaluating Existing Tech Products and Service Providers
 *. Providing ALL of The Tools A User Needs & Wants In One Place
@@ -52,8 +52,10 @@ Our Project Goal Is To Provide Information About Coding Resources Including:
 
 1. How To Learn Coding Languages
 2. How To Use Coding Tools
-3. How To Get Coding Certifications/Study Guides/Exams
-4. Examples Of Coder/Web Developer Resume Templates
-5. Coder Interview Questions
+3. How To Get Coding Certifications/Study Guides AND Complete Exams
+4. Understanding The Different Industries Coders Work In & The Special Skills Required For Each Industry
+5. Creating A Personal Profile That Will Add Value To The Creative Culture of A Company
+6. Examples Of Coder/Web Developer Resume Templates
+7. Coder Interview Questions
 
 
