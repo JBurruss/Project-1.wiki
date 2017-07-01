@@ -1,8 +1,10 @@
 ### Presentation Applications/Tools For Consideration:
 
-1. Reveal.js
-2. Slides.com
-3. Prezi.com
+**1. Slides.com Is The Online Editor Of Reveal.js:** https://slides.com/ 
+   
+   _Source Note: Reveal.js: http://lab.hakim.se/reveal-js/#/_
+
+**2. Prezi.com:** https://prezi.com
 
 
 ***
