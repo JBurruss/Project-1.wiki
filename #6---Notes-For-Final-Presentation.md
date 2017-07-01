@@ -12,8 +12,7 @@
 ### Presentation Outline/Notes:
 
 
-**[Presentation Topic #1] 
-
+**[Presentation Topic #1]: 
 
 Explain How Our Team Leader & Team Members Created A New Tech Product/Venture Idea]**
 
@@ -47,18 +46,17 @@ Our Innovation Strategy - How We Created A New Tech Product & A New Business Ven
 * Providing A Consistent High Quality User Experience On All Web Enabled Tech Devices
 * Keeping In Mind New User Interface and Functionality Standards:
   
-   1. Navigation
-   2. Graphic User Interface (e.g. Dashboards, Parallax) 
-   3. Integration of Major & Minor Tech Applications
-   4. Alerts (e.g. Push Notifications)
-   5. Preparation For Future Standards Like The Internet of Things (IoT)
+  1. Navigation
+  2. Graphic User Interface (e.g. Dashboards, Parallax) 
+  3. Integration of Major & Minor Tech Applications
+  4. Alerts (e.g. Push Notifications)
+  5. Preparation For Future Standards Like The Internet of Things (IoT)
 
 ***
 
 **[Presentation Topic #2] 
 
-
-**Project Goals**
+Project Goals**
 
 Our Project Goal Is To Provide Information About Coding Resources Including: 
 
