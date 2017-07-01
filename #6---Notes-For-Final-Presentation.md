@@ -12,9 +12,9 @@
 
 ### Presentation Outline/Notes:
 
-**Our Innovation Strategy - How We Created A New Tech Product & A New Business Venture: **
+**Our Innovation Strategy - How We Created A New Tech Product & A New Business Venture:**
 
-**Step #1. Evaluating Existing Tech Products and Services Markets:**
+**Step #1. Market Research > Evaluating Existing Tech Products and Services:** 
    
    The Big Four Tech Companies Provide The Following Services For The "Information Technology Industry":
    
@@ -24,18 +24,23 @@
    
    3. Amazon
 
-   4. Amazon
+   4. Apple
+
+   5. IBM
+
+   [INSERT BRIEF NOTE ABOUT: Gartner Research 
 
 
-**Step#2. Improving An Existing Market OR Creating A New Market**
+**Step#2. Choosing To Create OR Improve An Existing Tech Product/Service**
    
-*. Evaluating Existing Tech Products and Service Providers
 *. Providing ALL of The Tools A User Needs & Wants In One Place
 *. Providing A Consistent High Quality User Experience On All Web Enabled Tech Devices
-*. Keeping In Mind New Standards:
+*. Keeping In Mind New User Interface and Functionality Standards:
    
    Integration of Major & Minor Tech Applications
+  
    Push Notifications
+  
    Parallax
 
 1. Navigation
