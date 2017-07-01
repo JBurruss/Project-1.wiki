@@ -1,7 +1,6 @@
 ### Presentation Applications/Tools For Consideration:
 
-**1. Slides.com Is The Online Editor Of Reveal.js:** https://slides.com/ 
-   
+**1. Slides.com Is The Online Editor Of Reveal.js:** https://slides.com/    
    _Source Note: Reveal.js: http://lab.hakim.se/reveal-js/#/_
 
 **2. Prezi.com:** https://prezi.com
@@ -11,6 +10,10 @@
 
 
 ### Presentation Outline/Notes:
+
+
+_**[Presentation Topic #1: Explain How Our Team Leader & Team Members Created A New Tech Product/Venture Idea]**_
+
 
 **Our Innovation Strategy - How We Created A New Tech Product & A New Business Venture:**
 
@@ -49,6 +52,7 @@
 1. Graphic User Interface 
 
 
+***
 
 ### Project Goals
 
