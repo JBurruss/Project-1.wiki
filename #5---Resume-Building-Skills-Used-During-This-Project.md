@@ -1,6 +1,5 @@
+
 ### Resume Building Skills Used During This Project
-
-
 
 
 **Types of Web Based Applications Created**
@@ -20,15 +19,16 @@
 * In-Demand Skills Backed By A Unique Teamwork Philosophy ! :
 > People Lead Any Time They Set An Example For How To Learn From The Instructions and Creative Visions They Are Given and When They Meet and Exceed The Expectations Of The Visionary - Playing The Role of A Person Who Can Both Be Inspired AND Can Inspire Others. This Means That Every Person Can Lead By Having Respect For The Ideas of Others And By Working With Others To Create Visions That Are Greater Than One Person Can Imagine. - Sharyn Finney (Team Cheerleader!)
 
-* Full-Stack Developer
+* Full-Stack Developer With A Tech Stack Profile That Is A 90% Match/Fit For The Top 4 U.S. Tech Companies:
+  https://stackshare.io/the-master-coder   
 
-* Graphic User Interface & User Experience (Prototype) Designer (Using Adobe Creative Suite)
+* Graphic User Interface & User Experience Prototype Designer **(Using Adobe Creative Suite)**
 
-* Front-End Developer (Functionality Created With HTML5 and CSS3)  
+* Front-End Developer **(Functionality Created With HTML5 and CSS3) ** 
 
-* Back-End Developer (Functionality Created With JavaScript)
+* Back-End Developer **(Functionality Created With JavaScript)**
 
-* Database Developer (Functionality Created With PHP and Firebase)
+* Database Developer **(Functionality Created With PHP and Firebase)**
 
 * Project Management Skills for Coding/Technical Projects
 
@@ -39,6 +39,9 @@
 
 > On Average, It Takes One Week To Learn A New Skill & One Week To Create A New Business Venture, Business Model, and Marketing Strategy. 
  
+* Active Contributor To The Global Tech Community via Git Hub 
+  [SPECIAL NOTE: Will Add Our Group Project Presentation To The Reveal.js Git Hub Page 
+  https://github.com/hakimel/reveal.js/wiki/Example-Presentations]
 
 ***
 
