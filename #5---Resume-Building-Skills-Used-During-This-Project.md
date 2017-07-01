@@ -46,7 +46,7 @@
 
 * Creating Business Revenue Maximization Models
 
-* Designing Marketing Strategies for U.S. and International Markets
+* Designing Digital Marketing Strategies for U.S. and International Markets
 
 * Creating SEO/SEM Marketing Campaigns
   
