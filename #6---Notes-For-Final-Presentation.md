@@ -13,10 +13,12 @@
 
 
 **[Presentation Topic #1] 
+
+
 Explain How Our Team Leader & Team Members Created A New Tech Product/Venture Idea]**
 
 
-**Our Innovation Strategy - How We Created A New Tech Product & A New Business Venture:**
+Our Innovation Strategy - How We Created A New Tech Product & A New Business Venture:
 
 **Step #1. Market Research > Evaluating Existing Tech Products and Services:** 
    
@@ -41,9 +43,9 @@ Explain How Our Team Leader & Team Members Created A New Tech Product/Venture Id
 
 **Step#2. Choosing To Create OR Improve An Existing Tech Product/Service**
    
-*. Providing ALL of The Tools A User Needs & Wants In One Place
-*. Providing A Consistent High Quality User Experience On All Web Enabled Tech Devices
-*. Keeping In Mind New User Interface and Functionality Standards:
+* Providing ALL of The Tools A User Needs & Wants In One Place
+* Providing A Consistent High Quality User Experience On All Web Enabled Tech Devices
+* Keeping In Mind New User Interface and Functionality Standards:
   
    1. Navigation
    2. Graphic User Interface (e.g. Dashboards, Parallax) 
@@ -53,8 +55,10 @@ Explain How Our Team Leader & Team Members Created A New Tech Product/Venture Id
 
 ***
 
-### Project Goals
+**[Presentation Topic #2] 
 
+
+**Project Goals**
 
 Our Project Goal Is To Provide Information About Coding Resources Including: 
 
@@ -66,9 +70,13 @@ Our Project Goal Is To Provide Information About Coding Resources Including:
 6. Examples Of Coder/Web Developer Resume Templates
 7. Coder Interview Questions
 
+
+[INSERT SPECIAL NOTE ABOUT SIRAJ RIVAL]
+
 ***
 
-**[Presentation Topic # !!!!!]
+**[Presentation Topic #3]
+
 Our Professional Development Goals**
 
 Please See The Wiki Page Entitled "#5 Resume Building Skills Used During This Project". 
