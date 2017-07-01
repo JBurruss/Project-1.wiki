@@ -12,8 +12,9 @@
 ### Presentation Outline/Notes:
 
 
-_**[Presentation Topic #1: Explain How Our Team Leader & Team Members Created A New Tech Product/Venture Idea]**_
-
+**[Presentation Topic #1] 
+Explain How Our Team Leader & Team Members Created A New Tech Product/Venture Idea]**
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
 **Our Innovation Strategy - How We Created A New Tech Product & A New Business Venture:**
 
