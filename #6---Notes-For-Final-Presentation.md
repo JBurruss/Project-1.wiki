@@ -1,4 +1,4 @@
-### Presentation Applications/Tools For Consideration (As of Friday, June 30th, 2017):
+### Presentation Applications/Tools For Consideration:
 
 1. Reveal.js
 2. Slides.com
