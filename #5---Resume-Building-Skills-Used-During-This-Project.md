@@ -17,6 +17,7 @@
 **Technical Skills & Teamwork=Leadership Roles**
 
 * In-Demand Skills Backed By A Unique Teamwork Philosophy ! :
+  
   _People Lead Any Time They Set An Example For How To Learn From The Instructions and Creative Visions They Are Given and 
    When They Meet and Exceed The Expectations Of The Visionary - Playing The Role of A Person Who Can Both Be Inspired AND 
    Can Inspire Others. This Means That Every Person Can Lead By Having Respect For The Ideas of Others And By Working With 
@@ -39,6 +40,7 @@
 * Designing Efficient Workflow Processes for Coding Projects
 
 * Proficient Accelerated Learner & Innovator !
+  
   _Skilled At Learning New Concepts & Creating Ideas for New Business Ventures.
    On Average, It Takes One Week To Learn A New Skill & One Week To Create A New Business Venture, Business Model, and
    Marketing Strategy._ 
