@@ -12,9 +12,7 @@
 
 ### Presentation Outline/Notes:
 
-Our Innovation Strategy -
-
-How We Created A New Tech Product & A New Business Venture: 
+**Our Innovation Strategy - How We Created A New Tech Product & A New Business Venture: **
 
 **Step #1. Evaluating Existing Tech Products and Services Markets:**
    
