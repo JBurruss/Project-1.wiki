@@ -72,3 +72,9 @@ Our Project Goal Is To Provide Information About Coding Resources Including:
 **[Presentation Topic #3]: Our Professional Development Goals**
 
 Please See The Wiki Page Entitled "**#5 Resume Building Skills Used During This Project**". 
+
+***
+
+**[Presentation Topic #4]: Acknowledgements/Appreciation Section of Our Presentation**
+
+On Our Website, We Will Provide A List The Sources Used For To Create The Website Itself.
