@@ -9,7 +9,7 @@ _Source Note: YouTube Developer API Resources: https://www.youtube.com/yt/dev/ap
 
 _Source Note: YouTube Documentation Page: https://developers.google.com/youtube/documentation/_
 
-**3. Postman API:** https://developers.google.com/youtube/v3/code_samples/javascript
+**3. Postman API:** https://www.getpostman.com/
 
 _Source Note: The Postman API Will Be Used To Manage The Data For All Of The APIs Used For The Project._
 
