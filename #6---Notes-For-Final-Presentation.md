@@ -10,16 +10,24 @@
 
 ### Presentation Outline/Notes:
 
-Our Innovation Strategy: 
-How We Created A New Tech Product & A New Business Venture - Step-By-Step Guide: 
+Our Innovation Strategy -
+
+How We Created A New Tech Product & A New Business Venture: 
 
 **Step #1. Evaluating Existing Tech Products and Services Markets:**
+   
    The Big Four Tech Companies Provide The Following Services For The "Information Technology Industry":
-   Google 
-   Microsoft 
-   Amazon
+   
+   1. Google 
+   
+   2. Microsoft 
+   
+   3. Amazon
 
-*Step#2. Selecting Which Market We Will Server OR Which Market We Will C
+   4. Amazon
+
+
+**Step#2. Serving An Existing Market OR Creating A New Market**
    
 *. Evaluating Existing Tech Products and Service Providers
 *. Providing ALL of The Tools A User Needs & Wants In One Place
