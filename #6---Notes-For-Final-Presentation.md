@@ -12,9 +12,7 @@
 ### Presentation Outline/Notes:
 
 
-**[Presentation Topic #1]: 
-
-Explain How Our Team Leader & Team Members Created A New Tech Product/Venture Idea]**
+**[Presentation Topic #1]: Explain How Our Team Leader & Team Members Created A New Tech Product/Venture Idea]**
 
 
 Our Innovation Strategy - How We Created A New Tech Product & A New Business Venture:
@@ -54,9 +52,7 @@ Our Innovation Strategy - How We Created A New Tech Product & A New Business Ven
 
 ***
 
-**[Presentation Topic #2] 
-
-Project Goals**
+**[Presentation Topic #2]: Project Goals**
 
 Our Project Goal Is To Provide Information About Coding Resources Including: 
 
@@ -73,8 +69,6 @@ Our Project Goal Is To Provide Information About Coding Resources Including:
 
 ***
 
-**[Presentation Topic #3]
+**[Presentation Topic #3]: Our Professional Development Goals**
 
-Our Professional Development Goals**
-
-Please See The Wiki Page Entitled "#5 Resume Building Skills Used During This Project". 
+Please See The Wiki Page Entitled "**#5 Resume Building Skills Used During This Project**". 
