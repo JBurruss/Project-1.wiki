@@ -1,4 +1,4 @@
-_SPECIAL NOTE: Team Member Abbreviated Names Are Next To Resources They Provided For The Wiki >>> DScott / JBuruss / SFinney_
+**_SPECIAL NOTE:** Team Member Abbreviated Names Are Next To Resources They Provided For The Wiki >>> DScott / JBuruss / SFinney_
 
 ### List of Core Functionality APIs Used For This Project
 
@@ -45,11 +45,14 @@ _Note: We Want To Giver Users The Option To Create An Account and To Log-In To T
 
 **_Posted By SFinney (Fri - 6/30/2017)_**
 
+
+
 **6. LinkedIn API:** https://developer.linkedin.com/#
 
 _Note: Using LinkedIN We Can Also Recommend Tech Industry Influencers and Companies They Should Follow._
 
 **_Posted By SFinney (Fri - 6/30/2017)_**
+
 
 
 **7. Git Book:** https://www.gitbook.com 
