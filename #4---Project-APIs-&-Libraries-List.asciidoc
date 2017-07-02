@@ -1,4 +1,8 @@
-**_SPECIAL NOTE:** Team Member Abbreviated Names Are Next To Resources They Provided For The Wiki >>> DScott / JBuruss / SFinney_
+**_SPECIAL NOTE:** 
+
+Team Member Abbreviated Names Are Next To Resources They Provided For The Wiki >>> DScott / JBuruss / SFinney_
+
+***
 
 ### List of Core Functionality APIs Used For This Project
 
@@ -13,7 +17,7 @@ _Source Note: YouTube Documentation Page: https://developers.google.com/youtube/
 _Tutorial/Ref Note: Help With YouTubeSearch API Documentation: https://www.youtube.com/watch?v=-vH2eZAM30s_
 
 ----
-**_Note: DScott Provided Tutorial Video Guide Which Clarifies The YouTubeSearch API Call Process (Sun - 7/2/2017)_**
+Note: DScott Provided Tutorial Video Guide Which Clarifies The YouTubeSearch API Call Process (Sun - 7/2/2017)
 ----
 
 
